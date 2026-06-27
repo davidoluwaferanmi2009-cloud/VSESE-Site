@@ -1,0 +1,256 @@
+/* ============================================
+   ABOUT PAGE STYLES
+   ============================================ */
+
+/* About Cards Grid - Mission, Vision, Values */
+.about-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 3rem auto;
+    padding: 0 1rem;
+}
+
+.about-card {
+    background-color: white;
+    padding: 2rem 1.5rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 25, 45, 0.08);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.about-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 40px rgba(15, 25, 45, 0.14);
+}
+
+.card-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #5e1e03 0%, #8b3a1f 100%);
+    border-radius: 12px;
+    color: white;
+    font-size: 1.75rem;
+}
+
+.about-card h3 {
+    margin: 0;
+    color: #20263a;
+    font-size: 1.3rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.about-card p {
+    margin: 0;
+    color: #5b637a;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+/* About Section */
+.about-section {
+    max-width: 900px;
+    margin: 3rem auto;
+    padding: 2rem 1.5rem;
+}
+
+.about-section h3 {
+    color: #20263a;
+    font-size: 1.75rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    padding-bottom: 0.75rem;
+    border-bottom: 3px solid #5e1e03;
+    display: inline-block;
+}
+
+.about-section p {
+    color: #4a4f63;
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 1.25rem;
+}
+
+.about-section p:last-of-type {
+    margin-bottom: 0;
+}
+
+/* Benefits List */
+.benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 1.5rem 0 0;
+    display: grid;
+    gap: 1.25rem;
+}
+
+.benefits-list li {
+    padding: 1rem 1.5rem;
+    background-color: white;
+    border-left: 4px solid #5e1e03;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(15, 25, 45, 0.06);
+    color: #4a4f63;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.benefits-list li:hover {
+    transform: translateX(4px);
+    box-shadow: 0 6px 18px rgba(15, 25, 45, 0.1);
+}
+
+.benefits-list strong {
+    color: #20263a;
+    font-weight: 700;
+}
+
+/* Category Grid */
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.category-card {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    padding: 1.75rem;
+    border-radius: 12px;
+    border: 2px solid #e9e7e7;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.category-card:hover {
+    border-color: #5e1e03;
+    box-shadow: 0 12px 30px rgba(94, 30, 3, 0.15);
+    transform: translateY(-4px);
+}
+
+.category-card h4 {
+    color: #20263a;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin: 0 0 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.category-card p {
+    color: #5b637a;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* Button Wrapper */
+.button-wrapper {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    padding: 3rem 1.5rem;
+}
+
+.btn-course {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.95rem 2.5rem;
+    background-color: #5e1e03;
+    color: white;
+    text-decoration: none;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    transition: all 0.3s ease;
+    box-shadow: 0 10px 25px rgba(94, 30, 3, 0.2);
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.btn-course:hover {
+    background-color: #7a2a05;
+    transform: translateY(-2px);
+    box-shadow: 0 14px 35px rgba(94, 30, 3, 0.3);
+    color:#fff;
+}
+
+.btn-course:focus-visible {
+    outline: 3px solid rgba(94, 30, 3, 0.4);
+    outline-offset: 4px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .about-cards {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+        margin: 2rem auto;
+    }
+
+    .about-section {
+        padding: 1.5rem 1rem;
+    }
+
+    .about-section h3 {
+        font-size: 1.4rem;
+        margin-bottom: 1rem;
+    }
+
+    .button-wrapper {
+        gap: 1rem;
+        padding: 2rem 1rem;
+    }
+
+    .btn-course {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .category-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-list {
+        gap: 1rem;
+    }
+
+    .benefits-list li {
+        padding: 0.9rem 1.25rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-section h3 {
+        font-size: 1.2rem;
+    }
+
+    .about-card h3 {
+        font-size: 1.1rem;
+    }
+
+    .category-card h4 {
+        font-size: 0.95rem;
+    }
+
+    .benefits-list li {
+        font-size: 0.9rem;
+    }
+}

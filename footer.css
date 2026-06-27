@@ -1,0 +1,143 @@
+/* Footer — extracted from index.css
+   Modern, accessible and responsive footer styles
+*/
+:root {
+    --footer-bg-1: #07101d;
+    --footer-bg-2: #0b1220;
+    --footer-accent: #ffb03b;
+    --footer-text: #d7d7d7;
+    --footer-muted: #9aa3b0;
+}
+
+.footer {
+    background: linear-gradient(180deg, var(--footer-bg-1), var(--footer-bg-2));
+    color: var(--footer-text);
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    box-sizing: border-box;
+    border-top: 1px solid rgba(255,255,255,0.03);
+}
+
+.footer-inner {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: clamp(1rem, 2vw, 2rem);
+    max-width: 1200px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+.footer-col {
+    min-width: 0;
+}
+
+.footer-col h3 {
+    margin: 0 0 0.6rem;
+    color: #ffffff;
+    font-size: 0.98rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.footer-about p {
+    margin: 0;
+    color: var(--footer-muted);
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links a {
+    display: inline-block;
+    color: var(--footer-text);
+    text-decoration: none;
+    padding: 0.25rem 0;
+    font-size: 0.95rem;
+    transition: color 160ms ease, transform 160ms ease;
+}
+
+.footer-links a:hover,
+.footer-links a:focus-visible {
+    color: var(--footer-accent);
+    transform: translateX(6px);
+    outline: none;
+}
+
+.social-links {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 0.75rem;
+    padding: 0;
+}
+
+.social-links li {
+    list-style: none;
+}
+
+/* Slight visual tweak: larger tappable icons */
+.social-links a {
+    width: 48px;
+    height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.03);
+    color: #fff;
+    text-decoration: none;
+    transition: transform 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+    transform: translateY(-6px);
+    background: var(--footer-accent);
+    color: var(--footer-bg-1);
+    box-shadow: 0 10px 30px rgba(255,176,59,0.14);
+    outline: none;
+}
+
+.footer a:focus-visible {
+    outline: 3px solid rgba(255,176,59,0.18);
+    outline-offset: 3px;
+    border-radius: 6px;
+}
+
+@media (max-width: 900px) {
+    .footer-inner {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    .footer-inner {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    .footer {
+        padding: 1.25rem 1rem;
+    }
+    .social-links {
+        justify-content: flex-start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .social-links a,
+    .footer-links a {
+        transition: none;
+    }
+}
+
+/* Small footer-bottom row for microcopy */
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0.75rem auto 0;
+    color: rgba(255,255,255,0.45);
+    font-size: 0.85rem;
+    text-align: center;
+}

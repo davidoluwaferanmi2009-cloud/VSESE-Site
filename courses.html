@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Vocation Skill & Entrepreneurship Study Centre</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="footer.css">
+    <link rel="icon" type="image/png" href="Image/Poly Logo.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js" 
+      integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq" 
+      crossorigin="anonymous">
+    </script>
+    <script src="index.js" defer></script>
+    
+    <header>
+        <div class="nav_bar">
+            <div class="logo">
+                <img src="Image/VSESC logo.png" alt="VSESC logo" onerror="this.style.display='none'" />
+            </div>
+
+            <nav class="mid_nav" aria-label="Primary navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html" aria-current="page">Courses</a>
+                <a href="admissions.html">Admission</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <a href="login.html" class="lg_btn">Login</a>
+                <a href="register.html" class="rg_btn">Register</a>
+                <button class="nav-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+
+        <div id="mobile-menu" class="mobile-menu" hidden aria-hidden="true">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="courses.html" aria-current="page">Courses</a>
+            <a href="admissions.html">Admissions</a>
+            <a href="contact.html">Contact</a>
+            <div class="menu-actions">
+                <a href="login.html" class="lg_btn">Login</a>
+                <a href="register.html" class="rg_btn">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="mid_sec" id="courses" aria-label="Courses page">
+        <div class="way_learn_1">EXPLORE YOUR FUTURE PATH</div>
+        <h2 class="our-courses-text">OUR COURSES</h2>
+        <p class="page-intro">Choose from hands-on trade programs designed to build practical skills, entrepreneurial confidence, and career-ready experience.</p>
+
+        <div class="course-toolbar">
+            <div class="tool-group">
+                <div class="search-field">
+                    <input 
+                        id="courseSearch" 
+                        type="search"
+                        placeholder="Search courses..." 
+                        aria-label="Search courses" />
+                    <button type="button" class="search-button" aria-label="Search courses">
+                        <i class="fa fa-search" aria-hidden="true"></i>
+                    </button>
+                </div>
+            </div>
+            <div class="tool-group">
+                <select id="courseCategory" aria-label="Filter by category">
+                    <option value="">All categories</option>
+                    <option value="Construction">Construction</option>
+                    <option value="Hospitality">Hospitality</option>
+                    <option value="Production">Production</option>
+                    <option value="Digital Skills">Digital Skills</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="courses course-grid">
+            <article class="card" data-category="Hospitality">
+                <a href="#" class="card-link" aria-label="Barbing course">
+                    <img src="Image/Barbing 1.png" class="card-img-top" loading="lazy" alt="Barbing training session" />
+                    <div class="card-body">
+                        <h3 class="card-title">Barbing</h3>
+                        <p class="card-description">Learn the art of creating beautiful hairstyles and gaining confidence in your skills.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Bead Works course">
+                    <img src="Image/Bead.png" class="card-img-top" loading="lazy" alt="Bead works training session" />
+                    <div class="card-body">
+                        <h3 class="card-title">Bead Works</h3>
+                        <p class="card-description">Learn the art of creating beautiful jewelry and gaining confidence in your skills.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Construction">
+                <a href="#" class="card-link" aria-label="Block Moulding and Concreting course">
+                    <img src="Image/Block 1.png" class="card-img-top" loading="lazy" alt="Block moulding and concreting training session" />
+                    <div class="card-body">
+                        <h3 class="card-title">Block Moulding & Concreting</h3>
+                        <p class="card-description">Hands-on training in block production, concrete mixing, and site preparation for building strong foundations.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Hospitality">
+                <a href="#" class="card-link" aria-label="Catering and Confectioneries course">
+                    <img src="Image/Cake 4.png" class="card-img-top" loading="lazy" alt="Catering and confectioneries practical class" />
+                    <div class="card-body">
+                        <h3 class="card-title">Catering & Confectioneries</h3>
+                        <p class="card-description">Develop food preparation, dessert creation, and hospitality service skills for event and small-business success.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Cosmetology course">
+                    <img src="Image/Cosmetology 1.png" class="card-img-top" loading="lazy" alt="Cosmetology training session" />
+                    <div class="card-body">
+                        <h3 class="card-title">Cosmetology</h3>
+                        <p class="card-description">Learn the art of skincare, makeup application, and hair styling to build a successful career in the beauty industry.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Construction">
+                <a href="#" class="card-link" aria-label="Electrical Installation course">
+                    <img src="Image/Electrical Installation.png" class="card-img-top" loading="lazy" alt="Electrical installation training session" />
+                    <div class="card-body">
+                        <h3 class="card-title">Electrical Installation</h3>
+                        <p class="card-description">Learn the fundamentals of electrical systems, safety protocols, and installation techniques for residential and commercial applications.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Fish Farming course">
+                    <img src="Image/Fish farming.png" class="card-img-top" loading="lazy" alt="Students working together" />
+                    <div class="card-body">
+                        <h3 class="card-title">Fish Farming</h3>
+                        <p class="card-description">Master the techniques of raising and managing fish in controlled environments.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Digital Skills">
+                <a href="#" class="card-link" aria-label="GSM Repairs and Servicing course">
+                    <img src="Image/GSM 1.png" class="card-img-top" loading="lazy" alt="GSM repairs and servicing training session" />
+                    <div class="card-body">
+                        <h3 class="card-title">GSM Repairs and Servicing</h3>
+                        <p class="card-description">Learn the skills needed to diagnose and fix issues with GSM devices, ensuring optimal performance and customer satisfaction.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Household Products course">
+                    <img src="Image/Household 3.png" class="card-img-top" loading="lazy" alt="Household products training and production" />
+                    <div class="card-body">
+                        <h3 class="card-title">Household Products</h3>
+                        <p class="card-description">Learn to create everyday goods with practical production, packaging, and market-ready design techniques.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Leather Works course">
+                    <img src="Image/Shoe making.png" class="card-img-top" loading="lazy" alt="Students working on leather projects" />
+                    <div class="card-body">
+                        <h3 class="card-title">Leather Works</h3>
+                        <p class="card-description">Master the techniques of working with leather to create durable and stylish products.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Construction">
+                <a href="#" class="card-link" aria-label="Modern Car Repairs and Servicing course">
+                    <img src="Image/Modern car repair.png" class="card-img-top" loading="lazy" alt="Students working on modern car" />
+                    <div class="card-body">
+                        <h3 class="card-title">Modern Car Repairs and Servicing</h3>
+                        <p class="card-description">Learn the skills needed to diagnose and fix issues with modern vehicles, ensuring optimal performance and customer satisfaction.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Pure Water Production and Marketing course">
+                    <img src="Image/Pure water.png" class="card-img-top" loading="lazy" alt="Students working on pure water production" />
+                    <div class="card-body">
+                        <h3 class="card-title">Pure Water Production and Marketing</h3>
+                        <p class="card-description">Learn the skills needed to produce and market pure water products for consumer and commercial use.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Construction">
+                <a href="#" class="card-link" aria-label="Solar Installation course">
+                    <img src="Image/Solar 2.webp" class="card-img-top" loading="lazy" alt="Students working together" />
+                    <div class="card-body">
+                        <h3 class="card-title">Renewable Energy and Solar Installation</h3>
+                        <p class="card-description">Learn the techniques of installing and maintaining solar energy systems for residential and commercial use.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Textile Technology course">
+                    <img src="Image/Textile tech.png" class="card-img-top" loading="lazy" alt="Students working on textile projects" />
+                    <div class="card-body">
+                        <h3 class="card-title">Textile Technology</h3>
+                        <p class="card-description">Learn the skills needed to design, produce, and market textile products for various industries.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Production">
+                <a href="#" class="card-link" aria-label="Tailoring and Fashion Design course">
+                    <img src="Image/Fashion 2.png" class="card-img-top" loading="lazy" alt="Tailoring and fashion design class" />
+                    <div class="card-body">
+                        <h3 class="card-title">Tailoring & Fashion Design</h3>
+                        <p class="card-description">Master garment making, pattern cutting, and finishing skills for custom clothing and retail fashion.</p>
+                    </div>
+                </a>
+            </article>
+
+            <article class="card" data-category="Digital Skills">
+                <a href="#" class="card-link" aria-label="Web Design and Software Development course">
+                    <img src="Image/Digital skill.png" class="card-img-top" loading="lazy" alt="Technology classroom" />
+                    <div class="card-body">
+                        <h3 class="card-title">Web Design and Software Development</h3>
+                        <p class="card-description">Explore digital tools, basic tech support, and online business skills for modern entrepreneurship.</p>
+                    </div>
+                </a>
+            </article>
+
+        </div>
+
+        <div class="button-wrapper">
+            <a 
+                href="register.html" 
+                class="btn-course" 
+                aria-label="Register for a course">
+                Apply Now
+            </a>
+        </div>
+    </section>
+
+    <!-- <FOOTER> -->
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col footer-about">
+                <h3>About us</h3>
+                <p>The Centre was established in compliance with the Federal Government's initiative through NBTE that all tertiary institutions in Nigeria must establish Entrepreneurship Development Centres (EDC) to solve graduates' unemployment crises by ensuring that they acquire functional entrepreneurial skills, desirable work habits in addition to their formal education.</p>
+            </div>
+            <div class="footer-col footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="courses.html">Courses</a></li>
+                    <li><a href="admission.html">Admission</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col footer-social">
+                <h3>Connect With Us</h3>
+                <p>Follow us for campus news, events, and student success stories.</p>
+                <ul class="social-links">
+                    <li><a href="#" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="Twitter"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                    <li><a href="#" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom" role="contentinfo">
+          <p>© 
+            <span id="js-year" aria-live="polite"></span>
+             Vocational Skill &amp; Entrepreneurship Study Centre — All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
